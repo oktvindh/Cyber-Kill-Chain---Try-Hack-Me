@@ -2,6 +2,8 @@
 
 Catatan pembelajaran dan penyelesaian dari room **Cyber Kill Chain** di TryHackMe. Kerangka kerja _Cyber Kill Chain®_ dikembangkan oleh Lockheed Martin pada tahun 2011 berdasarkan konsep militer untuk memetakan tahapan serangan siber secara terstruktur.
 
+### Indah Oktaviana 202343500255 Y7C
+
 ## Daftar Tahapan Cyber Kill Chain
 
 1. **Reconnaissance** (Pengintaian)
